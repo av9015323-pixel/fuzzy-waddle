@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КриптоИнвест — Инвестиции</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background: #0b0f1a; color: #e8edf5; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+        .navbar { background: #141b2b; padding: 0.8rem 2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.2rem; border-bottom: 1px solid #2a3a5a; box-shadow: 0 4px 12px rgba(0,0,0,0.6); }
+        .navbar a { color: #b0c7e8; text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 30px; transition: all 0.2s; background: transparent; }
+        .navbar a:hover { background: #2a3a5a; color: #f0f6ff; }
+        .navbar a.active { background: #3b6ea0; color: white; }
+        .container { flex: 1; max-width: 1200px; margin: 2rem auto; padding: 0 2rem 2rem; width: 100%; }
+        .page-card { background: #151e2e; border-radius: 32px; padding: 2rem 2.2rem; box-shadow: 0 12px 28px rgba(0,0,0,0.8); border: 1px solid #2a3f5a; backdrop-filter: blur(2px); margin-bottom: 2rem; }
+        h1 { font-size: 2.4rem; font-weight: 600; letter-spacing: -0.5px; margin-bottom: 1.5rem; color: #d6e5ff; border-left: 6px solid #4b8fd8; padding-left: 1.2rem; }
+        h2 { font-size: 1.6rem; font-weight: 500; margin: 1.8rem 0 0.8rem; color: #b6d0f0; }
+        h3 { font-size: 1.3rem; font-weight: 500; margin: 1.4rem 0 0.4rem; color: #9bb9e0; }
+        p { margin-bottom: 1rem; color: #d4dcee; font-size: 1.05rem; }
+        .image-grid { display: flex; flex-wrap: wrap; gap: 1.8rem; justify-content: center; margin: 2rem 0 1.2rem; }
+        .image-item { background: #0f1825; border-radius: 24px; padding: 0.8rem 0.8rem 0.4rem; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.5); max-width: 260px; border: 1px solid #2f4465; transition: 0.2s; }
+        .image-item:hover { transform: scale(1.02); border-color: #5a80b0; }
+        .image-item img { width: 100%; height: auto; border-radius: 18px; background: #1e2b3e; display: block; }
+        .image-item p { margin: 0.6rem 0 0.2rem; font-size: 0.95rem; color: #b6cae8; font-weight: 400; }
+        .image-item small { color: #7e95b6; font-size: 0.8rem; }
+        ul, ol { padding-left: 1.6rem; margin: 1rem 0; }
+        li { margin-bottom: 0.4rem; color: #ccd9f0; }
+        .quote { font-style: italic; border-left: 4px solid #4b8fd8; padding: 0.8rem 1.2rem; margin: 1.2rem 0; background: #1a253a; border-radius: 12px; color: #c5d7f2; }
+        .footer { text-align: center; padding: 2rem 1rem 1.2rem; color: #6a7f9e; border-top: 1px solid #1f2e44; margin-top: 1rem; font-size: 0.95rem; background: #0b0f1a; }
+        @media (max-width: 750px) { .container { padding: 0 1rem; } .page-card { padding: 1.5rem; } h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О бирже</a>
+        <a href="invest.html" class="active">Инвестиции</a>
+        <a href="crypto.html">Криптовалюты</a>
+        <a href="safety.html">Безопасность</a>
+    </nav>
+    <div class="container">
+        <div class="page-card">
+            <h1>Инвестиции в криптовалюты</h1>
+            <div class="image-grid">
+                <div class="image-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Crect width='200' height='120' fill='%23214d3a'/%3E%3Ctext x='25' y='70' fill='%23b0f0b0' font-size='16'%3E🌱 Стратегии%3C/text%3E%3C/svg%3E" alt="Стратегии">
+                    <p>Долгосрочные и краткосрочные</p>
+                </div>
+                <div class="image-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Crect width='200' height='120' fill='%233b4a2a'/%3E%3Ctext x='30' y='70' fill='%23f5e68c' font-size='16'%3E📊 Портфель%3C/text%3E%3C/svg%3E" alt="Портфель">
+                    <p>Диверсификация активов</p>
+                </div>
+            </div>
+            <p>Инвестиции в криптовалюты требуют продуманного подхода. Мы не даём рекомендаций, но описываем популярные стратегии: HODL, усреднение (DCA), стейкинг и доходное фермерство.</p>
+            <h2>Основные принципы</h2>
+            <ul>
+                <li><strong>Диверсификация:</strong> не вкладывайте всё в один актив.</li>
+                <li><strong>Риск-менеджмент:</strong> определяйте допустимую сумму потерь.</li>
+                <li><strong>Фундаментальный анализ:</strong> изучайте whitepaper и команду.</li>
+                <li><strong>Технический анализ:</strong> графики и индикаторы для входа.</li>
+            </ul>
+            <h3>Стейкинг и доходность</h3>
+            <p>Многие биржи предлагают стейкинг с доходностью 3–12% годовых. Это пассивный способ заработка, но важно учитывать периоды блокировки и риски валидаторов.</p>
+            <div class="image-grid">
+                <div class="image-item">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'%3E%3Crect width='200' height='120' fill='%23305940'/%3E%3Ctext x='28' y='70' fill='%23d4f5d4' font-size='15'%3E🪙 Стейкинг%3C/text%3E%3C/svg%3E" alt="Стейкинг">
+                    <p>Доход от стейкинга</p>
+                </div>
+            </div>
+            <p>Помните: высокая доходность часто сопряжена с высокими рисками. Инвестируйте только те средства, которые готовы потерять.</p>
+        </div>
+    </div>
+    <footer class="footer">
+        <p>© 2025 КриптоИнвест · Информационный портал о криптобиржах и инвестициях<br> 
+        Все материалы носят образовательный характер. Не является инвестиционной рекомендацией.</p>
+    </footer>
+</body>
+</html>
